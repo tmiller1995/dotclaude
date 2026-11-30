@@ -39,7 +39,7 @@
   },
   "statusLine": {
     "type": "command",
-    "command": "powershell -ExecutionPolicy Bypass -File \"C:\\Users\\skinn\\.claude\\plugins\\cache\\ponytail\\ponytail\\5.3.2\\hooks\\ponytail-statusline.ps1\""
+    "command": "powershell -ExecutionPolicy Bypass -File \"C:\\Users\\skinn\\.claude\\ponytail-statusline.ps1\""
   },
   "enabledPlugins": {
     "csharp-lsp@claude-plugins-official": false,
@@ -61,13 +61,16 @@
       }
     }
   },
-  "effortLevel": "xhigh",
+  "effortLevel": "medium",
   "modelSettings": {
     "claude-fable-5-1": {
       "effortLevel": "high"
     },
     "claude-opus-5-5": {
-      "effortLevel": "high"
+      "effortLevel": "medium"
+    },
+    "claude-fable-5-2": {
+      "effortLevel": "medium"
     }
   },
   "awaySummaryEnabled": false,
