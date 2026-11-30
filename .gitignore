@@ -18,6 +18,7 @@
 !/skills/
 !/commands/
 !/scripts/
+!/ponytail-statusline.ps1
 
 # claude.ai synced-skills cache (runtime state, re-synced on demand).
 /skills/synced/
