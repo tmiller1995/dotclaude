@@ -45,7 +45,8 @@
     "csharp-lsp@claude-plugins-official": false,
     "typescript-lsp@claude-plugins-official": false,
     "ponytail@ponytail": true,
-    "impeccable@impeccable": true
+    "impeccable@impeccable": true,
+    "mattpocock-skills@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "ponytail": {
